@@ -14,7 +14,7 @@ details. After success the workflow **disables itself**.
 
 ---
 
-## How it works
+## How it will works
 
 1. Checks whether an instance with the same name already exists (if so, it stops).
 2. Auto-detects the availability domain, a public subnet and the latest Ubuntu 24.04 ARM image.
